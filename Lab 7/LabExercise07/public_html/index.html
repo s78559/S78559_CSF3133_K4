@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkmate Chess Club</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for social media icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- 3. SIDE NAVIGATION -->
+    <nav class="sidebar">
+        <h2 class="logo">♟ CHECKMATE</h2>
+
+        <a href="#home"><i class="fas fa-home"></i> Home</a>
+        <a href="#about"><i class="fas fa-chess"></i> About</a>
+        <a href="#slideshow"><i class="fas fa-images"></i> Gallery</a>
+        <a href="#profile"><i class="fas fa-user"></i> Profile</a>
+        <a href="#progress"><i class="fas fa-chart-line"></i> Progress</a>
+        <a href="#faq"><i class="fas fa-circle-question"></i> FAQ</a>
+        <a href="#login"><i class="fas fa-sign-in-alt"></i> Login</a>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- 1. TRANSPARENT IMAGE TEXT -->
+        <section id="home" class="hero">
+
+            <div class="hero-overlay">
+                <p class="hero-small">WELCOME TO THE WORLD OF CHESS</p>
+
+                <h1>THINK BEYOND<br>THE BOARD.</h1>
+
+                <p>
+                    Every move tells a story.
+                    Every game creates a champion.
+                    Discover the art of strategy with Checkmate Chess Club.
+                </p>
+
+                <a href="#about" class="hero-btn">EXPLORE MORE</a>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section">
+
+            <p class="section-subtitle">OUR CLUB</p>
+
+            <h2 class="section-title">More Than Just A Game</h2>
+
+            <p class="about-text">
+                Checkmate Chess Club is a community for chess enthusiasts
+                who share a passion for strategy, creativity and intellectual
+                challenges.
+
+                Whether you are a beginner or an experienced player,
+                our club provides a place to learn, compete and improve
+                your chess skills.
+            </p>
+
+            <div class="features">
+
+                <div class="feature-card">
+                    <i class="fas fa-chess-knight"></i>
+                    <h3>Learn</h3>
+                    <p>Improve your chess knowledge and strategic thinking.</p>
+                </div>
+
+                <div class="feature-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3>Compete</h3>
+                    <p>Participate in exciting chess tournaments and challenges.</p>
+                </div>
+
+                <div class="feature-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Connect</h3>
+                    <p>Meet other chess players and build friendships.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 4. AUTOMATIC SLIDESHOW -->
+        <section id="slideshow" class="section gallery-section">
+
+            <p class="section-subtitle">OUR MOMENTS</p>
+
+            <h2 class="section-title">Chess Gallery</h2>
+
+            <div class="slideshow-container">
+
+                <div class="slide active">
+                    <img src="https://images.unsplash.com/photo-1586165368502-1bad197a6461?w=1200"
+                    alt="Chess pieces on a chessboard">
+                    <div class="slide-caption">The Art of Strategy</div>
+                </div>
+
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?w=1200"
+                    alt="Chess game">
+                    <div class="slide-caption">Every Move Matters</div>
+                </div>
+
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1580541832626-2a7131ee809f?w=1200"
+                    alt="Chessboard and chess pieces">
+                    <div class="slide-caption">Think Like a Champion</div>
+                </div>
+
+                <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="next" onclick="changeSlide(1)">&#10095;</button>
+
+            </div>
+
+            <div class="dots">
+                <span class="dot active-dot" onclick="currentSlide(0)"></span>
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+            </div>
+
+        </section>
+
+
+        <!-- 5. PROFILE CARD -->
+        <section id="profile" class="section profile-section">
+
+            <p class="section-subtitle">MEET THE PLAYER</p>
+
+            <h2 class="section-title">Club Profile</h2>
+
+            <div class="profile-card">
+
+                <img
+                    src="president.png"
+                    alt="Chess Club President"
+                    class="profile-img">
+
+                <h2>Khoo Yeak Chen</h2>
+
+                <p class="profile-role">Chess Club President</p>
+
+                <p class="profile-description">
+                    Passionate about chess, strategy and continuous learning.
+                    My goal is to inspire more people to discover the beauty
+                    of chess.
+                </p>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 6. PROGRESS BAR -->
+        <section id="progress" class="section progress-section">
+
+            <p class="section-subtitle">OUR ACHIEVEMENTS</p>
+
+            <h2 class="section-title">Club Progress</h2>
+
+            <p class="progress-description">
+                Our club continues to grow through learning,
+                participation and teamwork.
+            </p>
+
+            <div class="progress-item">
+
+                <div class="progress-label">
+                    <span>Member Development</span>
+                    <span>85%</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" data-progress="85"></div>
+                </div>
+
+            </div>
+
+            <div class="progress-item">
+
+                <div class="progress-label">
+                    <span>Tournament Preparation</span>
+                    <span>70%</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" data-progress="70"></div>
+                </div>
+
+            </div>
+
+            <div class="progress-item">
+
+                <div class="progress-label">
+                    <span>Community Engagement</span>
+                    <span>95%</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" data-progress="95"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 7. COLLAPSIBLE SECTION -->
+        <section id="faq" class="section faq-section">
+
+            <p class="section-subtitle">NEED TO KNOW?</p>
+
+            <h2 class="section-title">Frequently Asked Questions</h2>
+
+            <div class="faq-container">
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+                        Do I need chess experience to join?
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                    <div class="faq-answer">
+                        <p>
+                            No! Beginners are welcome. Our club provides
+                            opportunities for everyone to learn and improve.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+                        How can I participate in tournaments?
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                    <div class="faq-answer">
+                        <p>
+                            Members can register for upcoming tournaments
+                            through the club committee.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+                        What activities does the club organize?
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                    <div class="faq-answer">
+                        <p>
+                            We organize chess training, friendly matches,
+                            tournaments and social activities.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 2. FORM ON IMAGE -->
+        <section id="login" class="login-section">
+
+            <div class="login-card">
+
+                <p class="section-subtitle">JOIN OUR COMMUNITY</p>
+
+                <h2>Welcome Back</h2>
+
+                <p class="login-description">
+                    Sign in and continue your chess journey.
+                </p>
+
+                <form id="loginForm">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required>
+
+                    <label for="password">Password</label>
+
+                    <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    required>
+
+                    <button type="submit" class="login-btn">
+                        LOGIN
+                    </button>
+
+                </form>
+
+                <p id="loginMessage"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <h2>♟ CHECKMATE CHESS CLUB</h2>
+
+            <p>
+                Think strategically. Play passionately.
+                Grow together.
+            </p>
+
+            <p class="copyright">
+                &copy; 2026 Checkmate Chess Club. All Rights Reserved.
+            </p>
+
+        </footer>
+
+    </main>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
