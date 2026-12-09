@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+ 
+<!--
+==================================================
+ERROR IDENTIFICATION - PROBLEM A
+==================================================
+
+ACTUAL CODING ERRORS
+
+Error 1 (Line 8):
+The banner position is set to static instead of relative.
+This prevents the banner text from being positioned
+relative to the banner container.
+
+Error 2 (Line 12):
+The banner text background uses rgba(0, 0, 0, 0),
+making it completely transparent and reducing text readability.
+
+Error 3 (Line 39):
+The JavaScript uses getElementsByClassName("slides"),
+but the HTML slideshow elements use the class name "slide".
+This causes the slideshow collection to be empty.
+
+Error 4 (Line 43-45):
+The slideIndex is incremented before displaying the current
+image, causing the first image to be skipped.
+
+Error 5 (Line 44):
+The comparison operator uses > instead of >=.
+This allows slideIndex to reach an invalid array index.
+
+Error 6 (Line 45):
+The code may access slides[slideIndex] outside the
+available collection, resulting in an undefined element.
+
+Error 7 (Line 46):
+setTimeout(showSlides(), 3000) executes the function
+immediately instead of passing the function as a callback.
+This causes uncontrolled recursive execution.
+
+Error 8 (Line 51):
+The JavaScript searches for the element ID "Join",
+but the HTML button uses the ID "join".
+Element IDs are case-sensitive.
+
+Error 9 (Line 52):
+The condition progress <= 100 allows the progress value
+to exceed 100%.
+
+Error 10 (Line 54):
+The progress bar width is assigned without a percentage
+unit, making the CSS width value invalid.
+
+Error 11 (Line 57):
+An extra closing statement }); causes a JavaScript
+syntax error and prevents the script from executing.
+
+Error 12 (Line 58):
+querySelector("collapsible") is missing the dot
+required to select an HTML class.
+The correct selector is ".collapsible".
+
+Error 13 (Line 59):
+querySelector(".content") selects only the first
+matching FAQ answer panel instead of selecting all panels.
+
+==================================================
+END OF ERROR IDENTIFICATION
+==================================================
+-->
+
+
+    <title>EcoKampus Volunteer Day</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+
+</head>
+
+<body>
+
+    <!-- PART 2: FIXED SIDE NAVIGATION -->
+    <nav class="sidebar">
+
+        <h2>EcoKampus</h2>
+
+        <a href="#home">Home</a>
+        <a href="#gallery">Activities</a>
+        <a href="#registration">Registration</a>
+        <a href="#faq">FAQ</a>
+
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- SECTION 1: IMAGE BANNER -->
+        <section id="home" class="banner">
+
+            <img src="banner.jpg" alt="Students cleaning the beach">
+
+            <div class="banner-text">
+
+                <h1>EcoKampus Volunteer Day</h1>
+
+                <p>
+                    Join us in making our campus and environment
+                    cleaner, greener and better!
+                </p>
+
+                <a href="#registration" class="banner-button">
+                    Join Our Mission
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 2: AUTOMATIC SLIDESHOW -->
+        <section id="gallery" class="section">
+
+            <h2>Our Volunteer Activities</h2>
+
+            <p class="section-description">
+                Discover how our volunteers contribute
+                towards a sustainable environment.
+            </p>
+
+            <div class="slideshow-container">
+
+                <div class="slide">
+                    <img src="photo1.jpg" alt="Beach cleaning activity">
+                    <div class="caption">Beach Clean-up</div>
+                </div>
+
+                <div class="slide">
+                    <img src="photo2.jpg" alt="Tree planting activity">
+                    <div class="caption">Tree Planting</div>
+                </div>
+
+                <div class="slide">
+                    <img src="photo3.jpg" alt="Recycling activity">
+                    <div class="caption">Recycling Booth</div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 3: VOLUNTEER REGISTRATION PROGRESS -->
+        <section id="registration" class="section registration-section">
+
+            <h2>Volunteer Registration Progress</h2>
+
+            <p class="section-description">
+                Help us reach our volunteer registration target!
+            </p>
+
+            <!-- Progress percentage -->
+            <div class="progress-info">
+
+                <span>Registration Progress</span>
+
+                <span id="percentage">0%</span>
+
+            </div>
+
+            <!-- Progress bar -->
+            <div class="progress-container">
+
+                <div class="progress-bar" id="bar"></div>
+
+            </div>
+
+            <!-- Registration buttons -->
+            <div class="registration-buttons">
+
+                <button id="join" type="button">
+                    Join as Volunteer
+                </button>
+
+                <button id="reset" type="button">
+                    Reset
+                </button>
+
+            </div>
+
+            <!-- Registration status -->
+            <p id="message" aria-live="polite">
+                Registration is now open!
+            </p>
+
+        </section>
+
+
+        <!-- SECTION 4: FAQ -->
+        <section id="faq" class="section faq-section">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <p class="section-description">
+                Find out more about our volunteer activities.
+            </p>
+
+            <div class="faq-container">
+
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+
+                    <button class="collapsible"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="answer1">
+
+                        Who can join?
+
+                        <span class="faq-icon">+</span>
+
+                    </button>
+
+                    <div class="content" id="answer1" hidden>
+
+                        <p>
+                            All UMT students are welcome to participate
+                            in EcoKampus Volunteer Day.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+
+                    <button class="collapsible"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="answer2">
+
+                        What activities will be organized?
+
+                        <span class="faq-icon">+</span>
+
+                    </button>
+
+                    <div class="content" id="answer2" hidden>
+
+                        <p>
+                            Activities include beach cleaning,
+                            tree planting and recycling campaigns.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+
+                    <button class="collapsible"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="answer3">
+
+                        Do I need to bring any equipment?
+
+                        <span class="faq-icon">+</span>
+
+                    </button>
+
+                    <div class="content" id="answer3" hidden>
+
+                        <p>
+                            Basic cleaning equipment and materials
+                            will be provided by the organizing committee.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <h2>EcoKampus Volunteer Day</h2>
+
+            <p>
+                Small Actions, Big Changes.
+                Together for a Greener Future.
+            </p>
+
+            <p class="copyright">
+                &copy; 2026 EcoKampus Club. All Rights Reserved.
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- External JavaScript -->
+    <script src="lab7_ExerA.js"></script>
+
+</body>
+
+</html>

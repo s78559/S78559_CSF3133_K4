@@ -1,0 +1,391 @@
+
+/* =====================================
+   GENERAL WEBSITE SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f4;
+    color: #333;
+}
+
+
+/* =====================================
+   PART 2: FIXED SIDE NAVIGATION
+===================================== */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100vh;
+    background-color: #164b35;
+    padding: 25px 15px;
+    z-index: 1000;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #68a678;
+    color: white;
+    padding-left: 25px;
+}
+
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+.main-content {
+    margin-left: 220px;
+}
+
+.section {
+    padding: 60px 40px;
+    text-align: center;
+    scroll-margin-top: 20px;
+}
+
+.section h2 {
+    color: #164b35;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   PART 1: IMAGE BANNER
+===================================== */
+
+.banner {
+    position: relative;
+    height: 400px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 85%;
+    text-align: center;
+
+    color: white;
+    padding: 30px;
+
+    background-color: rgba(0, 0, 0, 0.55);
+    border-radius: 10px;
+}
+
+.banner-text h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.banner-text p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.banner-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #4caf50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.banner-button:hover {
+    background-color: #2e7d32;
+}
+
+
+/* =====================================
+   PART 1: AUTOMATIC SLIDESHOW
+===================================== */
+
+.slideshow-container {
+    max-width: 850px;
+    height: 400px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: #ddd;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.65);
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+/* =====================================
+   PART 2: VOLUNTEER PROGRESS BAR
+===================================== */
+
+.registration-section {
+    background-color: #e9f2e9;
+}
+
+.progress-info {
+    max-width: 600px;
+    margin: 30px auto 10px;
+
+    display: flex;
+    justify-content: space-between;
+
+    font-weight: bold;
+    color: #164b35;
+}
+
+.progress-container {
+    max-width: 600px;
+    height: 25px;
+    background-color: #cccccc;
+    margin: auto;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #4caf50;
+    transition: width 0.4s ease;
+}
+
+.registration-buttons {
+    margin-top: 25px;
+}
+
+.registration-buttons button {
+    padding: 12px 25px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#join {
+    background-color: #2e7d32;
+    color: white;
+}
+
+#join:hover {
+    background-color: #1b5e20;
+}
+
+#join:disabled {
+    background-color: #999999;
+    cursor: not-allowed;
+}
+
+#reset {
+    background-color: #555555;
+    color: white;
+}
+
+#reset:hover {
+    background-color: #333333;
+}
+
+#message {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #164b35;
+}
+
+
+/* =====================================
+   PART 2: FAQ COLLAPSIBLE SECTION
+===================================== */
+
+.faq-section {
+    background-color: #ffffff;
+}
+
+.faq-container {
+    max-width: 750px;
+    margin: auto;
+    text-align: left;
+}
+
+.faq-item {
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.collapsible {
+    width: 100%;
+    padding: 18px;
+    border: none;
+    background-color: #164b35;
+    color: white;
+
+    text-align: left;
+    font-size: 16px;
+
+    cursor: pointer;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    transition: 0.3s;
+}
+
+.collapsible:hover {
+    background-color: #2e7d32;
+}
+
+.faq-icon {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.content {
+    padding: 20px;
+    background-color: #f1f1f1;
+    line-height: 1.7;
+    color: #444;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    background-color: #164b35;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer h2 {
+    margin-bottom: 15px;
+}
+
+.footer p {
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.copyright {
+    margin-top: 20px;
+    border-top: 1px solid #ffffff55;
+    padding-top: 15px;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px;
+    }
+
+    .sidebar h2 {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .sidebar a {
+        padding: 10px;
+        margin: 3px;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .banner {
+        height: 350px;
+    }
+
+    .banner-text h1 {
+        font-size: 28px;
+    }
+
+    .section {
+        padding: 40px 20px;
+    }
+
+    .slideshow-container {
+        height: 280px;
+    }
+
+}
